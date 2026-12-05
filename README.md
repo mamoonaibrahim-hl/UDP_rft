@@ -1,5 +1,4 @@
 # Reliable File Transfer over UDP (Group 12)
-# Reliable File Transfer over UDP (Group 12)
 
 EE-347 Computer Networks semester project, NUST SEECS, Fall 2026.
 
