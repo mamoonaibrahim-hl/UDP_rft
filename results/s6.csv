@@ -1,0 +1,10 @@
+scenario,mode,window,delay_ms,jitter_ms,loss_pct,duplicate_pct,corrupt_pct,reorder_pct,rate_mbps,file_size,rep,completion_s,goodput_mbps,retransmissions,retrans_ratio_pct,server_duplicates,server_out_of_order,server_corrupt_dropped,hash_ok,status,probe_rtt_ms,pcap_retransmissions,pcap_match,wall_s,timestamp
+s6,sliding,32,0,0,0,5,0,0,0,1048576,1,0.055,152.129,0,0.0,55,0,0,True,OK,0.75,,,0.34,2026-11-27T23:33:31
+s6,sliding,32,0,0,0,5,0,0,0,1048576,2,0.053,157.781,0,0.0,54,0,0,True,OK,0.75,,,0.25,2026-11-27T23:33:31
+s6,sliding,32,0,0,0,5,0,0,0,1048576,3,0.078,107.271,0,0.0,42,0,0,True,OK,0.75,,,0.28,2026-11-27T23:33:32
+s6,sliding,32,10,0,0,0,0,25,0,1048576,1,82.814,0.101,7966,88.61,0,7966,0,True,OK,33.51,,,83.15,2026-11-27T23:34:57
+s6,sliding,32,10,0,0,0,0,25,0,1048576,2,79.781,0.105,7752,88.33,0,7752,0,True,OK,33.51,,,80.05,2026-11-27T23:36:17
+s6,sliding,32,10,0,0,0,0,25,0,1048576,3,87.27,0.096,8426,89.16,0,8426,0,True,OK,33.51,,,87.6,2026-11-27T23:37:45
+s6,sliding,32,0,0,0,0,1,0,0,1048576,1,2.885,2.908,256,20.0,0,246,10,True,OK,0.96,,,3.16,2026-11-27T23:37:50
+s6,sliding,32,0,0,0,0,1,0,0,1048576,2,3.533,2.375,332,24.48,0,321,11,True,OK,0.96,,,3.82,2026-11-27T23:37:54
+s6,sliding,32,0,0,0,0,1,0,0,1048576,3,5.139,1.632,487,32.23,0,467,20,True,OK,0.96,,,5.41,2026-11-27T23:38:00
