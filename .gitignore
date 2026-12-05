@@ -4,3 +4,7 @@ received/
 captures/
 testfiles/
 .pytest_cache/
+results/work/
+logs/
+*.part
+*.bad
