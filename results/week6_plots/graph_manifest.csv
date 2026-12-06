@@ -1,0 +1,8 @@
+graph,filename_stem,source
+G1,g1_completion_vs_delay,s2.csv
+G2,g2_goodput_vs_loss,s3.csv
+G3,g3_retransmissions_vs_loss,s3.csv
+G4,g4_goodput_vs_window,s4.csv
+G5,g5_outage_sequence_timeline,s5a.csv + s5_logs/s5a_rep1..3.csv
+G6,g6_concurrent_completion,s7.csv
+G7,g7_selective_comparison,s8.csv

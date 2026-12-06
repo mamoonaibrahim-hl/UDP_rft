@@ -1,0 +1,2 @@
+scenario,runs,completion_s_mean,completion_s_std,recovery_s_mean,recovery_s_std,retransmissions_mean,retransmissions_std
+s5a,3,11.873333333333333,0.012220201853215972,2.6993333333333336,0.007767453465154143,160.0,0.0
