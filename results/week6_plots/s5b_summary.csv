@@ -1,0 +1,2 @@
+scenario,runs,abort_after_kill_s_mean,abort_after_kill_s_std,abort_after_last_ack_s_mean,abort_after_last_ack_s_std
+s5b,3,22.603333333333335,0.025166114784236474,22.833333333333332,0.025166114784236235
