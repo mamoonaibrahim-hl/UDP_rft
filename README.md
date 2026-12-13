@@ -203,7 +203,45 @@ docs/                specification, test-bed notes, weekly analysis
 results/             CSV results, plots, S5 logs
 ```
 
-## 8. Known limitations
+## 8. Week 7 demo
+
+Run the local Windows demo from the repository root:
+
+```powershell
+.\demo.ps1
+```
+
+The script creates a repeatable 1 MiB demo file, starts the server, runs the client
+with a window of 32, verifies both SHA-256 hashes and stops the server. Optional
+arguments are:
+
+```powershell
+.\demo.ps1 -FilePath .\myfile.bin -Window 32
+.\demo.ps1 -Loss 5 -DelayMs 50
+.\demo.ps1 -OutageSeconds 5 -OutageLengthSeconds 5
+```
+
+The script uses the Python impairment proxy for loss, delay and outage demonstrations;
+the direct `--Loss 0 --DelayMs 0` default does not require `tc netem`.
+
+To run an automated walkthrough for every planned week, including codec and
+receiver tests, a short S1 campaign, graph generation, live transfers, loss
+recovery and an outage, run:
+
+```powershell
+.\demo_all_weeks.ps1
+```
+
+The complete run includes the full pytest suite and can take several minutes.
+Use `-SkipFullTests`, `-SkipNetworkDemo` or `-SkipFinalImpairmentDemo` to omit
+those longer/live parts. Generated files and plots are kept in a unique folder
+under `%TEMP%`; the script prints its location at the end.
+
+For a clean backup or final delivery, use the checklist in
+`docs/week7-delivery.md`. For the complete week-by-week presentation script
+and commands, see `docs/week-by-week-demo.md`.
+
+## 9. Known limitations
 
 - **Test bed:** the network is simulated by a Python proxy on Windows loopback, not by
   `tc netem` on Linux. Windows timer resolution (1 to 15 ms) and Python overhead limit
